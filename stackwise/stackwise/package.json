@@ -1,0 +1,8 @@
+{
+  "name": "stackwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stackwise: a responsive, interactive, fast and accessible learning site",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": { "clean-css": "^5.3.3", "html-minifier-terser": "^7.2.0", "terser": "^5.31.0" }
+}
